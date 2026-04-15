@@ -1,0 +1,8 @@
+Anti-Gravity Simulation Results
+==================================================
+
+Steady-state error: 491.199258 m
+Overshoot: 491.199258 m
+Settling time: 10.000 s
+Total energy: 0.50 MJ
+Gravity reduction: 30.61%

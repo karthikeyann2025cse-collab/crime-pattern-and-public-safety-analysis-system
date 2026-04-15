@@ -1,0 +1,8 @@
+{
+  "total_tests": 10,
+  "passed": 10,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Casimir 1/d^4 Scaling",
+      "passed": 
